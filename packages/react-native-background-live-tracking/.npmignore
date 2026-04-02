@@ -1,0 +1,8 @@
+# Never publish Gradle / Android build outputs
+android/build
+android/.cxx
+android/.gradle
+**/.DS_Store
+*.iml
+.idea
+local.properties

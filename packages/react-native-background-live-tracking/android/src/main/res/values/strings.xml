@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="rn_blt_channel_id">rn_background_live_tracking</string>
+  <string name="rn_blt_channel_name">Live location tracking</string>
+  <string name="rn_blt_channel_id_map">rn_background_live_tracking_map</string>
+  <string name="rn_blt_channel_name_map">Live location (map preview)</string>
+</resources>
